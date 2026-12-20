@@ -37,7 +37,7 @@ const coreStack = [
 ];
 
 export default function ResumeSection() {
-  const resumeUrl = "/Dev_Maurya_Resume.pdf";
+  const resumeUrl = "https://drive.google.com/drive/folders/1x6gbqL2ZYOZSiKj6Rz0CA7qBY4vjLCfc";
 
   return (
     <section id="resume">
