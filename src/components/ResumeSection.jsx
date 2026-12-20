@@ -135,9 +135,9 @@ export default function ResumeSection() {
                     <circle cx="12" cy="12" r="3" />
                   </svg>
                   <span>Preview Resume</span>
-                </a>
+                </a> */}
               </div>
-            </div> */}
+            </div> 
 
             <div>
               <div className="resume-block">
