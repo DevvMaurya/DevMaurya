@@ -27,8 +27,7 @@ import FooterSection from "./components/FooterSection";
 import { usePortfolioEffects, useToast } from "./hooks/usePortfolioEffects";
 
 export default function Portfolio() {
-  const [developerName, setDeveloperName] = useState("DEV MAURYA");
-  const [setCustomizerOpen] = useState(false);
+  const [developerName] = useState("DEV MAURYA");
   const { activeSection, ultrasonic, updateUltrasonic } = usePortfolioEffects();
   const { toasts, showToast } = useToast();
 
