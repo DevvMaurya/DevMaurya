@@ -114,7 +114,7 @@ export default function ResumeSection() {
                   <span>Download Resume</span>
                 </a>
 
-                <a
+                {/* <a
                   className="btn btn-glass"
                   href={resumeUrl}
                   target="_blank"
@@ -137,7 +137,7 @@ export default function ResumeSection() {
                   <span>Preview Resume</span>
                 </a>
               </div>
-            </div>
+            </div> */}
 
             <div>
               <div className="resume-block">
