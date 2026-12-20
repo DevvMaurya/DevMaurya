@@ -28,16 +28,9 @@ import { usePortfolioEffects, useToast } from "./hooks/usePortfolioEffects";
 
 export default function Portfolio() {
   const [developerName, setDeveloperName] = useState("DEV MAURYA");
-  const [customizerOpen, setCustomizerOpen] = useState(false);
+  const [setCustomizerOpen] = useState(false);
   const { activeSection, ultrasonic, updateUltrasonic } = usePortfolioEffects();
   const { toasts, showToast } = useToast();
-
-  const applyName = (value) => {
-    const cleanName = (value || "DEV MAURYA").trim() || "DEV MAURYA";
-    setDeveloperName(cleanName);
-    document.title = `${cleanName} — iOS · Backend · IoT`;
-    setCustomizerOpen(false);
-  };
 
   const copyText = async (value, message) => {
     try {
