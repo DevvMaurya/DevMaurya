@@ -7,6 +7,7 @@ function App() {
     // <LeftVerticalBox />
     // <Rightbox />
     // </div>
+    <></>
   );
 }
 
