@@ -24,7 +24,6 @@ import ResumeSection from "./components/ResumeSection";
 import BackendSection from "./components/BackendSection";
 import IotSection from "./components/IotSection";
 import FooterSection from "./components/FooterSection";
-// import NameCustomizer from "./components/NameCustomizer";
 import { usePortfolioEffects, useToast } from "./hooks/usePortfolioEffects";
 
 export default function Portfolio() {
@@ -65,7 +64,6 @@ export default function Portfolio() {
       <IotSection ultrasonic={ultrasonic} updateUltrasonic={updateUltrasonic} />
       <FooterSection developerName={developerName} onCopyEmail={() => copyText("devvmaurya@gmail.com", "Email copied to clipboard")} onCopyPhone={() => copyText("+91 8200270283", "Phone number copied to clipboard")} />
       <button type="button" className="customize-pill" onClick={() => setCustomizerOpen(true)}><span>✎</span><span>Customize Name</span></button>
-      // <NameCustomizer developerName={developerName} isOpen={customizerOpen} onClose={() => setCustomizerOpen(false)} onSave={applyName} />
     </>
   );
 }
