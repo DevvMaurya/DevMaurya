@@ -20,6 +20,7 @@ import ToastContainer from "./components/ToastContainer";
 import OverviewSection from "./components/OverviewSection";
 import JourneySection from "./components/JourneySection";
 import ProjectsSection from "./components/ProjectsSection";
+import ResumeSection from "./components/ResumeSection";
 import BackendSection from "./components/BackendSection";
 import IotSection from "./components/IotSection";
 import FooterSection from "./components/FooterSection";
@@ -59,6 +60,7 @@ export default function Portfolio() {
       <OverviewSection developerName={developerName} />
       <JourneySection />
       <ProjectsSection />
+      <ResumeSection />
       <BackendSection />
       <IotSection ultrasonic={ultrasonic} updateUltrasonic={updateUltrasonic} />
       <FooterSection developerName={developerName} onCopyEmail={() => copyText("devvmaurya@gmail.com", "Email copied to clipboard")} onCopyPhone={() => copyText("+91 8200270283", "Phone number copied to clipboard")} />
