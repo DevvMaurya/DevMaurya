@@ -63,7 +63,6 @@ export default function Portfolio() {
       <BackendSection />
       <IotSection ultrasonic={ultrasonic} updateUltrasonic={updateUltrasonic} />
       <FooterSection developerName={developerName} onCopyEmail={() => copyText("devvmaurya@gmail.com", "Email copied to clipboard")} onCopyPhone={() => copyText("+91 8200270283", "Phone number copied to clipboard")} />
-      <button type="button" className="customize-pill" onClick={() => setCustomizerOpen(true)}><span>✎</span><span>Customize Name</span></button>
     </>
   );
 }
