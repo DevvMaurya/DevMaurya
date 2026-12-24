@@ -171,9 +171,9 @@ export default function ResumeSection() {
                   <div>
                     Email: <strong>devvmaurya@gmail.com</strong>
                   </div>
-                  <div>
+                  {/* <div>
                     Phone: <strong>+91 8200270283</strong>
-                  </div>
+                  </div> */}
                   <div>
                     Location: <strong>Surat, Gujarat, India</strong>
                   </div>
