@@ -216,10 +216,58 @@
     }
 
     @media (max-width: 680px) {
-      .nav-brand, .traffic-lights { display: none; }
-      .navbar { gap: 4px; padding: 8px 10px; }
-      .nav-links a { padding: 6px 9px; font-size: 0.75rem; }
-    }
+  .nav-wrap {
+    padding: 0 12px;
+  }
+
+  .nav-brand,
+  .traffic-lights {
+    display: none;
+  }
+
+  .navbar {
+    width: 100%;
+    min-width: 0;
+    gap: 4px;
+    padding: 8px 10px;
+    justify-content: flex-start;
+    overflow: hidden;
+  }
+
+  .nav-links {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    list-style: none;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    touch-action: pan-x;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links li {
+    flex: 0 0 auto;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 7px 12px;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+}
 
     /* Customize Name Pill Button */
     .customize-pill {
