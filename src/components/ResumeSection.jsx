@@ -2,7 +2,7 @@ import React from "react";
 
 const experiences = [
   {
-    title: "iOS Developer",
+    title: "Jr. iOS Developer",
     organization: "UniQual iTech",
     date: "December 2024 – Present",
     technologies: "Swift · UIKit · SwiftUI",
